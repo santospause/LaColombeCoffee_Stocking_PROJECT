@@ -11,7 +11,7 @@
 import java.util.Random;
 import java.io.PrintWriter;
 import java.io.FileOutputStream;
-import java.io.IOException;
+import java.io.FileNotFoundException;
 
 public class DataGenerator{
 
@@ -43,7 +43,7 @@ public class DataGenerator{
 
             output.close();
         }
-        catch (IOException e) {
+        catch (FileNotFoundException e) {
             System.out.println("Error creating output file: " + e.getMessage());
             return;
         }
